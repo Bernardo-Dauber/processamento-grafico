@@ -8,6 +8,12 @@ Trabalho **individual** — um único autor para código, testes e documentaçã
 
 ---
 
+## Vídeo de Apresentação
+
+- [Apresentação do Trabalho Grau B (YouTube)](https://youtu.be/dPVEw9nKxL8)
+
+---
+
 ## Descrição do Projeto
 
 Este programa foi desenvolvido como parte da disciplina *Processamento Gráfico:

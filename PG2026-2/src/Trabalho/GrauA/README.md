@@ -8,6 +8,12 @@ Trabalho **individual** — um único autor para código, assets derivados, test
 
 ---
 
+## Vídeo de Apresentação
+
+- [Apresentação do Trabalho Grau A (YouTube)](https://youtu.be/FC6vHNX3y5g)
+
+---
+
 ## Descrição do Projeto
 
 Este programa foi desenvolvido como parte da disciplina *Processamento Gráfico: Fundamentos* (Unisinos, 2026/2) para o **Trabalho Prático do Grau A**. Trata-se de um jogo 2D *platformer* simplificado em **C++17 e OpenGL 3.3+** (pipeline programável com *shaders* obrigatórios), aplicando na prática:

@@ -8,10 +8,10 @@ Repositório com os trabalhos e listas de exercícios desenvolvidos para a Ativi
 
 ## Trabalhos
 
-| Trabalho | Documentação | Tecnologias | Descrição |
-| --- | --- | --- | --- |
-| **Trabalho Grau A — Mini-Mario** | [README.md](PG2026-2/src/Trabalho/GrauA/README.md) | C++ / OpenGL 3.3+ (GLFW, GLAD, GLM) | Jogo 2D platformer com shaders, spritesheets animados, parallax, câmera, colisão AABB e leitura de fase via `config.txt`. |
-| **Trabalho Grau B — Editor de Imagens e Vídeo** | [README.md](PG2026-2/src/Trabalho/GrauB/README.md) | Python / OpenCV / Tkinter / Pillow (`uv`) | Aplicativo interativo em modo Foto e Webcam com 12 filtros combináveis em pipeline, canais RGB, operações aritméticas, stickers estáticos e animados (spritesheets), detecção facial (Haar Cascades) e desfoque/fundo virtual na webcam. |
+| Trabalho | Documentação | Vídeo | Tecnologias | Descrição |
+| --- | --- | --- | --- | --- |
+| **Trabalho Grau A — Mini-Mario** | [README.md](PG2026-2/src/Trabalho/GrauA/README.md) | [Assistir no YouTube](https://youtu.be/FC6vHNX3y5g) | C++ / OpenGL 3.3+ (GLFW, GLAD, GLM) | Jogo 2D platformer com shaders, spritesheets animados, parallax, câmera, colisão AABB e leitura de fase via `config.txt`. |
+| **Trabalho Grau B — Editor de Imagens e Vídeo** | [README.md](PG2026-2/src/Trabalho/GrauB/README.md) | [Assistir no YouTube](https://youtu.be/dPVEw9nKxL8) | Python / OpenCV / Tkinter / Pillow (`uv`) | Aplicativo interativo em modo Foto e Webcam com 12 filtros combináveis em pipeline, canais RGB, operações aritméticas, stickers estáticos e animados (spritesheets), detecção facial (Haar Cascades) e desfoque/fundo virtual na webcam. |
 
 ---
 
